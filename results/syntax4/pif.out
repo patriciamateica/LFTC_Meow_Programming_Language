@@ -1,0 +1,5 @@
+code   token        ST position
+11     meow         -
+1      const        3:0
+1      const        3:1
+41     ;            -

@@ -1,0 +1,5 @@
+position   type         symbol
+3:0        string       "big"
+4:0        identifier   a
+18:0       number       1
+19:0       number       2

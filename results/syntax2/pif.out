@@ -1,0 +1,21 @@
+code   token        ST position
+2      friend       -
+0      id           4:0
+33     =            -
+37     [            -
+1      const        18:0
+42     ,            -
+1      const        19:0
+38     ]            -
+41     ;            -
+12     sniff        -
+18     chunky       -
+35     (            -
+0      id           4:0
+36     )            -
+31     >            -
+1      const        18:0
+39     {            -
+11     meow         -
+1      const        3:0
+41     ;            -

@@ -1,0 +1,79 @@
+1. program -> stmt_list
+2. stmt_list -> statement stmt_list'
+3. stmt_list' -> statement stmt_list'
+4. stmt_list' -> eps
+5. statement -> list_decl
+6. statement -> num_decl
+7. statement -> assign
+8. statement -> input_stmt
+9. statement -> add_stmt
+10. statement -> map_stmt
+11. statement -> filter_stmt
+12. statement -> sort_stmt
+13. statement -> unique_stmt
+14. statement -> join_stmt
+15. statement -> output_stmt
+16. statement -> if_stmt
+17. statement -> for_stmt
+18. list_decl -> friend id = list_literal ;
+19. num_decl -> treats id num_decl_tail
+20. num_decl_tail -> ;
+21. num_decl_tail -> = arith ;
+22. assign -> ref = arith ;
+23. input_stmt -> adopt ref ;
+24. add_stmt -> paw id arith ;
+25. map_stmt -> cuddle id id => arith ;
+26. filter_stmt -> scratch id id => cond ;
+27. sort_stmt -> purr id order ;
+28. order -> up
+29. order -> down
+30. unique_stmt -> baby id ;
+31. join_stmt -> zoomies id string ;
+32. output_stmt -> meow out_list ;
+33. out_list -> out_item out_list'
+34. out_list' -> , out_item out_list'
+35. out_list' -> eps
+36. out_item -> string
+37. out_item -> arith
+38. if_stmt -> sniff cond block if_tail
+39. if_tail -> hiss block
+40. if_tail -> eps
+41. for_stmt -> biscuits id made id block
+42. block -> { stmt_list }
+43. list_literal -> [ list_body
+44. list_body -> ]
+45. list_body -> arith_list ]
+46. arith_list -> arith arith_list'
+47. arith_list' -> , arith arith_list'
+48. arith_list' -> eps
+49. cond -> and_cond cond'
+50. cond' -> or and_cond cond'
+51. cond' -> eps
+52. and_cond -> not_cond and_cond'
+53. and_cond' -> and not_cond and_cond'
+54. and_cond' -> eps
+55. not_cond -> not not_cond
+56. not_cond -> comparison
+57. comparison -> arith comp_op arith
+58. comp_op -> ==
+59. comp_op -> !=
+60. comp_op -> <
+61. comp_op -> <=
+62. comp_op -> >
+63. comp_op -> >=
+64. arith -> term arith'
+65. arith' -> + term arith'
+66. arith' -> - term arith'
+67. arith' -> eps
+68. term -> factor term'
+69. term' -> * factor term'
+70. term' -> / factor term'
+71. term' -> % factor term'
+72. term' -> eps
+73. factor -> number
+74. factor -> ref
+75. factor -> chunky ( id )
+76. factor -> ( arith )
+77. ref -> id ref_tail
+78. ref_tail -> [ arith ]
+79. ref_tail -> eps
